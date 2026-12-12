@@ -11,8 +11,8 @@ import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
-import Excelr.Assignment._7.controller.service.ProductService;
 import Excelr.Assignment._7.model.Product;
+import Excelr.Assignment._7.service.ProductService;
 
 @RestController
 public class ProductController {

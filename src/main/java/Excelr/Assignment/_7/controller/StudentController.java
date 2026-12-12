@@ -11,9 +11,9 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
-import Excelr.Assignment._7.controller.service.StudentService;
 import Excelr.Assignment._7.model.Product;
 import Excelr.Assignment._7.model.Student;
+import Excelr.Assignment._7.service.StudentService;
 
 @RestController
 public class StudentController {

@@ -1,4 +1,4 @@
-package Excelr.Assignment._7.controller.service;
+package Excelr.Assignment._7.service;
 
 import java.util.ArrayList;
 import java.util.List;

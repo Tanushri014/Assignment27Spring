@@ -9,10 +9,6 @@ import Excelr.Assignment._7.model.Product;
 
 @Service
 public class ProductService {
-
-	
-	
-	
 	
 	List <Product> pdlst=new ArrayList<>();
 	

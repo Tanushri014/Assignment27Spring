@@ -13,5 +13,16 @@ public class controller {
 	public String EnvironmentCall() {
 		return msg;
 	}
+	
+	
+	@Value("${app.welcome-message}")
+	private String wmsg;
+	@GetMapping("/api/welcome")
+	
+	public String welcome() {
+		
+		return wmsg;
+	}
+	
 
 }
